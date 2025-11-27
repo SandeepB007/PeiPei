@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Classified Assignment Scroll</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Import a sophisticated, old-style font */
+        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;700&display=swap');
+
+        body {
+            /* Simulating a dark, richly textured wooden desk */
+            background-color: #3b2818;
+            background-image: linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 20px 20px;
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .scroll-container {
+            /* The main scroll background, dark brown leather or wood frame */
+            background-color: #5d4037;
+            border: 8px solid #3e2723;
+            /* Deep leather border */
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.9), 0 0 15px rgba(255, 255, 255, 0.1) inset;
+            animation: fadeIn 1s ease-out;
+        }
+
+        .parchment {
+            /* The inner parchment paper area */
+            background-color: #fff8e1;
+            box-shadow: 0 0 10px rgba(0, 0, 0, 0.3) inset;
+            color: #4a2d1d;
+            /* Dark ink color */
+            line-height: 1.6;
+            position: relative;
+            /* Needed for folded corners */
+            overflow: hidden;
+            /* Ensures folds don't spill out */
+        }
+
+        /* --- Folded Corner CSS --- */
+        .parchment::before,
+        .parchment::after {
+            content: '';
+            position: absolute;
+            background: rgba(0, 0, 0, 0.05);
+            /* Shadow for fold */
+            z-index: 1;
+            /* Above parchment, below text */
+            box-shadow: -2px 2px 5px rgba(0, 0, 0, 0.2);
+            /* Soft shadow for depth */
+        }
+
+        /* Top-left fold */
+        .parchment::before {
+            top: 0;
+            left: 0;
+            border-top: 30px solid #f2e2be;
+            /* Color of the back of the fold */
+            border-right: 30px solid transparent;
+            width: 0;
+            height: 0;
+        }
+
+        /* Bottom-right fold */
+        .parchment::after {
+            bottom: 0;
+            right: 0;
+            border-bottom: 30px solid #f2e2be;
+            /* Color of the back of the fold */
+            border-left: 30px solid transparent;
+            width: 0;
+            height: 0;
+            box-shadow: 2px -2px 5px rgba(0, 0, 0, 0.2);
+            /* Soft shadow for depth */
+        }
+
+        .ink-text {
+            /* Simulating a rich, heavy ink */
+            font-weight: 400;
+            text-shadow: 0 0 1px #4a2d1d;
+        }
+
+        .title-seal {
+            /* Style for the central title area */
+            border-bottom: 2px solid #a1887f;
+        }
+
+        .hogwarts-seal {
+            width: 80px;
+            /* Size of the seal */
+            height: 80px;
+            background-image: url('https://upload.wikimedia.org/wikipedia/commons/e/ec/Hogwarts_crest_new.png');
+            /* Placeholder Hogwarts Crest */
+            background-size: cover;
+            background-position: center;
+            border-radius: 50%;
+            /* Makes it round */
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+            display: inline-block;
+            vertical-align: middle;
+            margin-right: 10px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body class="p-4 sm:p-8 min-h-screen flex justify-center items-center">
+
+    <div class="scroll-container w-full max-w-2xl mx-auto rounded-xl p-3 sm:p-5">
+
+        <!-- Inner Parchment Content -->
+        <div class="parchment p-6 sm:p-10 rounded-lg">
+
+            <header class="title-seal text-center pb-4 mb-6">
+                <p class="text-sm font-bold text-gray-700 uppercase tracking-widest mb-1">
+                    *** URGENT MESSAGE FROM GRYFFINDOR TOWER ***
+                </p>
+                <h1 class="text-3xl sm:text-4xl font-bold text-[#8b0000] italic">
+                    The Messenger's Scroll
+                </h1>
+            </header>
+
+            <!-- --- Email Header Text --- -->
+            <p class="text-lg mb-6 ink-text">
+                Esteemed Witch and Keeper of Secrets,
+            </p>
+
+            <p class="text-base mb-6 ink-text">
+                My messenger, the reliable Great Grey Owl, <i>"Hedwig"</i> has completed his run. The full details for our <b>classified date</b> :P are sealed within the document below.
+            </p>
+
+            <!-- --- The Linked Classified Document (The Image) ---
+            <div class="my-8 text-center">
+                <a href="YOUR_VIDEO_HOST_URL_OR_FULL_RES_IMAGE_LINK" target="_blank"
+                    class="inline-block transition duration-300 transform hover:scale-[1.01] hover:shadow-2xl hover:opacity-90 bg-red-800 text-white py-3 px-6 rounded-full font-bold uppercase tracking-wide text-lg"
+                    style="background-color: #7b0000; border: 2px solid #a0522d; box-shadow: 0 4px 10px rgba(0,0,0,0.5);">
+                    <span class="hogwarts-seal"></span>
+                    CLICK FOR CLASSIFIED DOCUMENT
+                </a>
+            </div> -->
+
+                        <!-- --- The Linked Classified Document (The Image) --- -->
+            <div class="my-8 text-center">
+                <a href="YOUR_VIDEO_HOST_URL_OR_FULL_RES_IMAGE_LINK" target="_blank"
+                    class="inline-block transition duration-300 transform hover:scale-[1.01] hover:shadow-2xl hover:opacity-90 bg-red-800 text-white py-3 px-6 rounded-full font-bold uppercase tracking-wide text-lg"
+                    style="background-color: #7b0000; border: 2px solid #a0522d; rgba(0,0,0,0.5); background-image: url('./GriffindorStamp.png'); background-size: 150px 150px; background-position: center; background-repeat: no-repeat; position: relative; opacity: 0.95;">
+                    <span class="hogwarts-seal"></span>
+                </a>
+            </div>
+
+            <!-- --- Email Footer Text --- -->
+            <p class="text-base mt-8 mb-4 ink-text">
+                He needs your answer immediately. Because this trip is top-secret, he is required to get your quick confirmation using one of the choices he will offer you before he flies home. 
+                <br>
+            </p>
+
+            <p class="text-base mt-8 mb-4 ink-text">
+                A. I solemnly swear that I am up to no good. Consider me locked in.
+                <br>
+                B. Yes, but if this involves danger, you owe me ice cream afterwards.
+                <br>
+                C. I'd rather be there than hear another word from you, you adorable dork.
+                <br>
+                D. Regrettably, I must decline. I'm Lazy.
+            </p>
+
+            <footer class="text-right border-t border-gray-500 pt-4 mt-6">
+                <p class="text-lg font-bold text-gray-700">Yours in Mischief Managed,</p>
+                <p class="text-xl font-bold italic text-[#006400] tracking-wide">Spectacular Sandy</p>
+                <p class="text-xs text-gray-500">(Department of Mysterious Happenings)</p>
+            </footer>
+
+        </div>
+    </div>
+</body>
+
+</html>
